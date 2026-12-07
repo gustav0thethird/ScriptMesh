@@ -1,5 +1,5 @@
-fastapi==0.165.0
-uvicorn==0.54.0
+fastapi==0.165.1
+uvicorn==0.55.0
 requests==2.34.2
 pydantic==2.14.4
-cryptography==50.0.2
+cryptography==51.0.1
